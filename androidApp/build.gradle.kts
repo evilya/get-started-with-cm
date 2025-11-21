@@ -10,7 +10,7 @@ kotlin {
 
         implementation(libs.androidx.activity.compose)
 
-        implementation(compose.components.uiToolingPreview)
+        debugImplementation(libs.compose.ui.tooling.preview)
     }
 }
 
